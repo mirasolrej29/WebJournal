@@ -1,0 +1,924 @@
+.w3-button {
+
+    border-radius: 30px !important;
+
+    padding: 12px 28px !important;
+
+    font-size: 14px;
+
+    letter-spacing: 1px;
+
+    transition: all .3s ease;
+
+}
+
+
+
+.w3-button:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+
+}
+
+
+
+/* ==========================
+   READ MORE ANIMATION
+========================== */
+
+#moreContent,
+#workMore,
+#dayMore {
+
+    overflow: hidden;
+
+    max-height: 0;
+
+    opacity: 0;
+
+    transition:
+    max-height .5s ease,
+    opacity .5s ease;
+
+}
+
+
+
+/* ==========================
+   CONTACT SECTION
+========================== */
+
+.contact-item {
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+    padding:18px;
+
+    margin-bottom:15px;
+
+    border-radius:15px;
+
+    background:#fafafa;
+
+    transition:.3s ease;
+
+}
+
+
+
+.contact-item:hover {
+
+    transform:translateX(8px);
+
+    background:#f1f1f1;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+
+
+.contact-item i {
+
+    font-size:32px;
+
+    width:50px;
+
+    text-align:center;
+
+}
+
+
+
+.contact-item span {
+
+    font-size:16px;
+
+}
+
+
+
+.contact-item a {
+
+    color:#333;
+
+    text-decoration:none;
+
+    font-weight:500;
+
+}
+
+
+
+.contact-item a:hover {
+
+    color:#777;
+
+    text-decoration:underline;
+
+}
+
+
+
+/* ==========================
+   COMPETENCY SKILLS
+========================== */
+
+
+.skill-box {
+
+    display:flex;
+
+    align-items:center;
+
+    gap:25px;
+
+}
+
+
+
+.skill-box img {
+
+    width:210px;
+
+    height:150px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+    flex-shrink:0;
+
+    transition:.3s ease;
+
+}
+
+
+
+.skill-box:hover img {
+
+    transform:scale(1.05);
+
+}
+
+
+
+.skill-description {
+
+    flex:1;
+
+    text-align:left;
+
+}
+
+
+
+.skill-description .w3-large {
+
+    font-size:20px;
+
+    font-weight:bold;
+
+}
+
+
+
+/* ==========================
+   THINKING SKILLS ICON STYLE
+========================== */
+
+
+.skill-icon {
+
+    font-size:55px;
+
+    width:90px;
+
+    text-align:center;
+
+    color:#333;
+
+    transition:.3s ease;
+
+}
+
+
+
+.skill-box:hover .skill-icon {
+
+    transform:scale(1.15) rotate(5deg);
+
+}
+
+
+
+/* ==========================
+   GOOGLE MAP
+========================== */
+
+
+.map-container iframe {
+
+    width:100%;
+
+    height:250px;
+
+    border:none;
+
+    border-radius:15px 15px 0 0;
+
+}
+
+
+
+/* ==========================
+   COMPANY IMAGE
+========================== */
+
+
+.company-image {
+
+    width:200px;
+
+    height:150px;
+
+    object-fit:cover;
+
+    display:block;
+
+    margin:20px auto;
+
+    border-radius:15px;
+
+}
+
+
+
+/* ==========================
+   FOOTER PORTFOLIO LINK
+========================== */
+
+
+.portfolio-link {
+
+    color:white;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+    transition:.3s ease;
+
+}
+
+
+
+.portfolio-link:hover {
+
+    color:#ccc;
+
+    letter-spacing:1px;
+
+}
+
+
+
+/* ==========================
+   CARD MODERN EFFECT
+========================== */
+
+
+.w3-card,
+.w3-card-4 {
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    transition:.3s ease;
+
+}
+
+
+
+.w3-card:hover,
+.w3-card-4:hover {
+
+    transform:translateY(-5px);
+
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+}
+
+
+
+/* ==========================
+   BLOG IMAGE EFFECT
+========================== */
+
+
+.w3-card-4 img {
+
+    transition:.4s ease;
+
+}
+
+
+
+.w3-card-4:hover img {
+
+    transform:scale(1.02);
+
+}
+
+
+
+/* ==========================
+   LIST ITEM MODERN STYLE
+========================== */
+
+
+.w3-ul li {
+
+    transition:.3s ease;
+
+}
+
+
+
+.w3-ul li:hover {
+
+    background:#fafafa;
+
+}
+
+
+
+/* ==========================
+   MOBILE RESPONSIVE
+========================== */
+
+
+@media screen and (max-width:600px){
+
+
+    .skill-box {
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+    }
+
+
+
+    .skill-box img {
+
+        width:100%;
+
+        height:auto;
+
+    }
+
+
+
+    .skill-icon {
+
+        font-size:45px;
+
+    }
+
+
+
+    .contact-item {
+
+        gap:15px;
+
+    }
+
+
+}
+
+/* ==========================
+   ANIMATED CYBER BACKGROUND
+========================== */
+
+body {
+
+    background:
+
+    linear-gradient(
+        -45deg,
+        #0f2027,
+        #203a43,
+        #2c5364,
+        #00d9ff7e,
+        #001f3f,
+        #0f2027
+    );
+
+
+    background-size:400% 400%;
+
+
+    animation:
+
+    gradientMove 15s ease infinite;
+
+
+    background-attachment:fixed;
+
+}
+
+
+
+
+@keyframes gradientMove {
+
+
+    0% {
+
+        background-position:0% 50%;
+
+    }
+
+
+    25% {
+
+        background-position:50% 100%;
+
+    }
+
+
+    50% {
+
+        background-position:100% 50%;
+
+    }
+
+
+    75% {
+
+        background-position:50% 0%;
+
+    }
+
+
+    100% {
+
+        background-position:0% 50%;
+
+    }
+
+    
+
+}
+
+body::before {
+
+
+    content:"";
+
+
+    position:fixed;
+
+
+    top:0;
+
+
+    left:0;
+
+
+    width:100%;
+
+
+    height:100%;
+
+
+    pointer-events:none;
+
+
+    background-image:
+
+
+    linear-gradient(
+        rgba(0,255,255,.05) 1px,
+        transparent 1px
+    ),
+
+
+    linear-gradient(
+        90deg,
+        rgba(0,255,255,.05) 1px,
+        transparent 1px
+    );
+
+
+    background-size:
+
+    40px 40px;
+
+
+    animation:
+
+    gridMove 10s linear infinite;
+
+
+}
+
+
+
+@keyframes gridMove {
+
+
+    from {
+
+        transform:translateY(0);
+
+    }
+
+
+    to {
+
+        transform:translateY(40px);
+
+    }
+
+}
+
+body::after {
+
+
+    content:"";
+
+
+    position:fixed;
+
+
+    width:300px;
+
+    height:300px;
+
+
+    border-radius:50%;
+
+
+    background:
+
+    radial-gradient(
+        circle,
+        rgba(0,255,255,.25),
+        transparent 70%
+    );
+
+
+    top:20%;
+
+
+    left:10%;
+
+
+    filter:blur(40px);
+
+
+    animation:
+
+    floatGlow 8s infinite alternate;
+
+
+    pointer-events:none;
+
+}
+
+
+
+@keyframes floatGlow {
+
+
+    from {
+
+        transform:
+        translate(0,0);
+
+    }
+
+
+    to {
+
+        transform:
+        translate(400px,200px);
+
+    }
+
+}
+
+.hero-header {
+
+
+    padding:70px 20px !important;
+
+
+    background:
+
+    linear-gradient(
+        135deg,
+        rgba(0,255,255,.15),
+        rgba(0,0,0,.4)
+    );
+
+
+    border-radius:20px;
+
+
+    margin-bottom:30px;
+
+
+    box-shadow:
+
+    0 0 30px rgba(0,255,255,.25);
+
+
+}
+
+
+
+/* ROBOT TITLE */
+
+.robot-title {
+
+
+    font-family:"Orbitron", sans-serif;
+
+
+    font-size:70px;
+
+
+    font-weight:900;
+
+
+    letter-spacing:8px;
+
+
+    color:#ffffff;
+
+
+    animation:
+
+    glow 2s infinite alternate;
+
+
+}
+
+
+
+.robot-title span {
+
+
+    background:
+
+    linear-gradient(
+        90deg,
+        #00ffff,
+        #ffffff,
+        #00ffff
+    );
+
+
+    background-size:200%;
+
+
+    -webkit-background-clip:text;
+
+
+    color:transparent;
+
+
+    animation:
+
+    textMove 4s linear infinite;
+
+
+}
+
+
+
+
+
+@keyframes textMove {
+
+
+    from{
+
+        background-position:0%;
+
+    }
+
+
+    to{
+
+        background-position:200%;
+
+    }
+
+
+}
+
+
+
+
+@keyframes glow {
+
+
+    from{
+
+
+        text-shadow:
+
+        0 0 10px cyan,
+        0 0 20px cyan;
+
+
+    }
+
+
+    to{
+
+
+        text-shadow:
+
+        0 0 30px cyan,
+        0 0 60px cyan;
+
+
+    }
+
+
+}
+
+
+
+
+.hero-subtitle {
+
+
+    color:white;
+
+
+    font-size:20px;
+
+
+}
+
+
+
+.robot-tag {
+
+
+    padding:8px 15px;
+
+
+    border-radius:20px;
+
+
+    background:
+
+    rgba(0,255,255,.15);
+
+
+    border:
+
+    1px solid cyan;
+
+
+    color:#00e1ff;
+
+
+    font-family:"Orbitron";
+
+
+}
+
+.w3-card,
+.w3-card-4 {
+
+    border-radius:20px;
+
+
+    overflow:hidden;
+
+
+    background:
+
+    linear-gradient(
+        145deg,
+        rgba(255,255,255,.95),
+        rgba(137, 159, 170, 0.9)
+    );
+
+
+    backdrop-filter:blur(10px);
+
+
+    transition:.4s;
+
+
+}
+
+.w3-card:hover,
+.w3-card-4:hover {
+
+
+    transform:
+
+    translateY(-8px);
+
+
+    box-shadow:
+
+
+    0 20px 40px
+
+    rgba(0,255,255,.25);
+
+
+
+}
+
+.w3-card img,
+.w3-card-4 img {
+
+
+    transition:.5s;
+
+
+}
+
+
+
+.w3-card:hover img,
+.w3-card-4:hover img {
+
+
+    transform:scale(1.05);
+
+
+}
+
+.w3-ul li {
+
+
+    border-radius:15px;
+
+
+    margin:10px;
+
+
+    transition:.3s;
+
+
+}
+
+
+
+.w3-ul li:hover {
+
+
+    background:
+
+    linear-gradient(
+        90deg,
+        rgba(0,255,255,.15),
+        transparent
+    );
+
+
+    transform:translateX(10px);
+
+
+}
+
+footer {
+
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #000428,
+        #007092
+    ) !important;
+
+
+    text-align:center;
+
+
+    border-radius:20px 20px 0 0;
+
+
+}

@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Web Journal</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Raleway">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+body,h1,h2,h3,h4,h5 {font-family: "Raleway", sans-serif}
+</style>
+</head>
+<body class="w3-light-grey">
+
+<!-- w3-content defines a container for fixed size centered content, 
+and is wrapped around the whole page content, except for the footer in this example -->
+<div class="w3-content" style="max-width:1400px">
+
+<!-- Header -->
+<header class="hero-header w3-container w3-center w3-padding-32">
+
+    <h1 class="robot-title">
+        <span>WEB JOURNAL</span>
+    </h1>
+
+
+    <p class="hero-subtitle">
+        
+        <span class="robot-tag">
+           IT INTERNSHIP EXPERIENCE
+        </span>
+    </p>
+
+
+</header>
+
+<!-- Grid -->
+<div class="w3-row">
+
+<!-- Blog entries -->
+<div class="w3-col l8 s12">
+  <!-- Blog entry -->
+  <div class="w3-card-4 w3-margin w3-white">
+    <img src="Assets/picmain2.jpg" alt="Nature" style="width:100%">
+    <div class="w3-container">
+      <h3><b>IT INTERNSHIP</b></h3>
+      <h5>On The Job Training Experience, <span class="w3-opacity">Awesome CX</span></h5>
+    </div>
+
+    <div class="w3-container">
+      <p>I chose to pursue an internship in the IT industry because it offers a plethora of career opportunities 
+        across various domains like software development, system admin, and technical skills, aligning 
+        perfectly with my career aspirations. This dynamic field's high demand for skilled professionals 
+        presents an excellent opportunity for me to enhance my skills and increase my marketability 
+        to potential employers, paving the way for long-term success.</p>
+
+
+        <div id="moreContent" style="display:none;">
+
+        <p>
+       I opted for an internship in Awesome CX primarily due to the abundant opportunities it offers in roles like IT support, 
+       system administration, inventory management, and technical jobs involving hardware configuration for laptops and PCs. 
+       These roles not only resonate with my career interests but also provide a diverse and hands-on experience in crucial aspects 
+       of information technology. By immersing myself in these areas, I aim to gain practical skills and knowledge that are directly 
+       applicable to real-world scenarios, preparing me for a successful and fulfilling career journey in the ever-evolving landscape of technology.
+        </p>
+
+        <p>
+       Joining Awesome CX in my internship with exceptional supervisors has been a game-changer for me. 
+       From the moment I stepped in, these supervisors have gone above and beyond, not just guiding me but also teaching me 
+       every skill necessary for the job. Their dedication to nurturing talent is evident in the comprehensive training sessions 
+       they conduct, covering technical expertise as well as essential soft skills. What sets them apart is their willingness to 
+       offer personalized support, whether it's through one-on-one coaching sessions, tailored development plans, or simply being 
+       there to address any queries or challenges I encounter.
+        </p>
+
+
+    </div>
+      <div class="w3-row">
+    
+        <div class="w3-col m8 s12">
+          <p>
+            <button 
+            id="readMoreBtn"
+            onclick="showMore()"
+            class="w3-button w3-padding-large w3-white w3-border">
+
+            <b>READ MORE »</b>
+
+            </button>
+        </p>
+        </div>
+        <div class="w3-col m4 w3-hide-small">
+        </div>
+      </div>
+    </div>
+  </div>
+  <hr>
+
+  
+
+  <!-- Blog entry -->
+<div class="w3-card-4 w3-margin w3-white">
+
+  <img src="Assets/pic10.jpg" alt="Norway" style="width:100%">
+
+  <div class="w3-container">
+    <h3><b>SELF DEVELOPMENT</b></h3>
+    <h5>
+      Personal Qualities Developed during my OJT Experience
+    </h5>
+  </div>
+
+
+  <div class="w3-container">
+
+    <p>
+      As an IT intern in a BPO company, I understand the importance of embodying 
+      various qualities to excel in my role. Responsibility is key as I manage 
+      tasks and meet the expectations of my supervisors and deadlines effectively. 
+      I maintain self-confidence to tackle challenges and communicate my ideas 
+      confidently to my fellow interns. Possessing appropriate social skills 
+      allows me to interact professionally to my superiors, supervisors, and agents.
+    </p>
+
+
+    <!-- HIDDEN CONTENT -->
+    <div id="workMore" style="display:none;">
+
+      <p>
+        Integrity is non-negotiable as I handle sensitive information with trustworthiness. Adaptability and flexibility are essential in navigating the dynamic 
+        IT environments within the company as it helps me to become more nimble of the things that i do, and should not do knowing that this things continually change. 
+        Being a team player fosters collaboration and synergy within other interns, in terms of doing tasks together since most of the job that was assigned to us 
+        was group tasks rather than individual tasks.
+      </p>
+
+
+      <p>
+        Self-direction, a positive work attitude, and self-motivation drive my continuous learning and improvement, enhancing my performance. 
+        Demonstrating good time management and being well-groomed contribute to my professional demeanor, while cooperation fosters proper 
+        and brotherly relationships in the workplace.
+      </p>
+
+
+      <p>
+        In various scenarios within the company, I showcase responsibility by taking ownership of assigned tasks, diligently working through technical challenges, 
+        and seeking guidance when needed. My self-confidence shines when I present solutions or ideas during group tasks or agent interactions. 
+        Possessing appropriate social skills is evident in my effective communication with fellow interns, supervisors and agents. 
+        I demonstrate adaptability and flexibility by swiftly adjusting to changes in immediate task transfer or time shifting. As a team player, 
+        I collaborate with fellow interns on troubleshooting issues or brainstorming solutions on how to finish given tasks fast.
+      </p>
+
+    </div>
+
+
+
+    <div class="w3-row">
+
+      <div class="w3-col m8 s12">
+
+        <p>
+          <button 
+          id="workBtn"
+          onclick="showWorkMore()"
+          class="w3-button w3-padding-large w3-white w3-border">
+
+          <b>READ MORE »</b>
+
+          </button>
+        </p>
+
+      </div>
+
+    </div>
+
+
+  </div>
+
+</div>
+
+ <!-- Blog entry -->
+<div class="w3-card-4 w3-margin w3-white">
+
+  <img src="Assets/pic11.jpg" alt="Norway" style="width:100%">
+
+  <div class="w3-container">
+    <h3><b>WORK EXPERIENCE</b></h3>
+    <h5>
+      Day to Day OJT Experience
+    </h5>
+  </div>
+
+
+  <div class="w3-container">
+
+    <p>
+      I always find tasks to do, asks supervisors if there are things that needs 
+      to be done like helping agents, inventory, audit, and tagging equipments. 
+      I do believe that this improves my skills in my course as it keeps me to 
+      remember many important knowledge that an I.T professional should have.
+    </p>
+
+
+    <!-- HIDDEN CONTENT -->
+    <div id="dayMore" style="display:none;">
+
+      <p>
+        As I handled important tasks during our internship, inventory and audit 
+        were not easy tasks. I needed to track every equipment that came in and 
+        went out from the storage, memorize the equipment listed, monitor transferred 
+        devices, identify where equipment was deployed, and determine which equipment 
+        was defective.
+      </p>
+
+    </div>
+
+
+
+    <div class="w3-row">
+
+      <div class="w3-col m8 s12">
+
+        <p>
+          <button 
+          id="dayBtn"
+          onclick="showDayMore()"
+          class="w3-button w3-padding-large w3-white w3-border">
+
+          <b>READ MORE »</b>
+
+          </button>
+        </p>
+
+      </div>
+
+    </div>
+
+
+  </div>
+
+</div>
+<!-- END BLOG ENTRIES -->
+</div>
+
+<!-- Introduction menu -->
+<div class="w3-col l4">
+  <!-- About Card -->
+  <div class="w3-card w3-margin w3-margin-top">
+  <img src="Assets/ResumePic.jpg" style="width:100%">
+    <div class="w3-container w3-white">
+      <h4><b>Regin Dell M. Mirasol</b></h4>
+      <p>An IT graduate and Creative Technologist with a strong passion for technology, creativity, and continuous learning.</p>
+    </div>
+  </div>
+
+  <<div class="w3-card w3-margin w3-margin-top">
+
+  <!-- GOOGLE MAP -->
+  <div class="map-container">
+    <iframe 
+      src="https://www.google.com/maps?q=Matina+Town+Square+Davao+City&output=embed"
+      width="100%"
+      height="250"
+      style="border:0;"
+      allowfullscreen=""
+      loading="lazy">
+    </iframe>
+  </div>
+
+
+  <div class="w3-container w3-white">
+
+    <h4><b>OJT COMPANY PROFILE</b></h4>
+
+    <p>
+      <b>Company Name:</b> Awesome CX
+    </p>
+
+    <p>
+      <b>Address:</b> Matina Town Square, Davao City
+    </p>
+
+    <p>
+      <b>Contacts:</b> careers@awesomcx.com
+    </p>
+
+  </div>
+
+</div>
+  
+  <hr>
+  
+  <!-- Posts -->
+  <div class="w3-card w3-margin">
+
+  <div class="w3-container w3-padding">
+    <h4>COMPETENCY SKILLS</h4>
+  </div>
+
+  <ul class="w3-ul w3-hoverable w3-white">
+
+    <li class="w3-padding-16">
+      <div class="skill-box">
+        <img src="Assets/pic8.jpg" alt="Hardware Troubleshooting">
+
+        <div class="skill-description">
+          <span class="w3-large"><b>HARDWARE TROUBLESHOOTING</b></span><br>
+          <span>
+            Change RAM, Batteries, Storage devices, plus checking the wirings inside a laptop.
+          </span>
+        </div>
+      </div>
+    </li>
+
+
+    <li class="w3-padding-16">
+      <div class="skill-box">
+        <img src="Assets/pic3.jpg" alt="Network Troubleshooting">
+
+        <div class="skill-description">
+          <span class="w3-large"><b>NETWORK TROUBLESHOOTING</b></span><br>
+          <span>
+            Aiding agents with their problems such as failing internet connections.
+          </span>
+        </div>
+      </div>
+    </li>
+
+
+    <li class="w3-padding-16">
+      <div class="skill-box">
+        <img src="Assets/pic5.jpg" alt="Inventory Management">
+
+        <div class="skill-description">
+          <span class="w3-large"><b>INVENTORY MANAGEMENT</b></span><br>
+          <span>
+            Properly manage, count, prepare and deploy equipment like laptops, monitors, headsets, mice, cables, etc.
+          </span>
+        </div>
+      </div>
+    </li>
+
+
+    <li class="w3-padding-16 w3-hide-medium w3-hide-small">
+      <div class="skill-box">
+        <img src="Assets/pic6.jpg" alt="System Administration">
+
+        <div class="skill-description">
+          <span class="w3-large"><b>SYSTEM ADMINISTRATION</b></span><br>
+          <span>
+            Creating accounts for every agent, then setting restrictions to their laptops depending on their business operations.
+          </span>
+        </div>
+      </div>
+    </li>
+
+  </ul>
+
+</div>
+  <hr> 
+ 
+<!-- Posts -->
+  <hr>
+  <div class="w3-card w3-margin">
+
+  <div class="w3-container w3-padding">
+<h4>THINKING SKILLS</h4>
+  </div>
+
+
+  <ul class="w3-ul w3-hoverable w3-white">
+
+
+    <li class="w3-padding-16">
+      <div class="skill-box">
+
+        <i class="fa-solid fa-book-open skill-icon"></i>
+
+        <div class="skill-description">
+          <span class="w3-large"><b>LEARNING</b></span><br>
+          <span>
+            Throughout my BSIT coursework, I've consistently engaged in acquiring new knowledge and skills across various IT domains, fostering a mindset of continual learning crucial in this rapidly evolving field.
+          </span>
+        </div>
+
+      </div>
+    </li>
+
+
+
+    <li class="w3-padding-16">
+      <div class="skill-box">
+
+        <i class="fa-solid fa-brain skill-icon"></i>
+
+        <div class="skill-description">
+          <span class="w3-large"><b>REASONING</b></span><br>
+          <span>
+            In my studies, I've been challenged to analyze complex problems, evaluate solutions through logical reasoning, and enhance my critical thinking abilities, particularly in debugging code, troubleshooting networks, and assessing system problems.
+          </span>
+        </div>
+
+      </div>
+    </li>
+
+
+
+    <li class="w3-padding-16">
+      <div class="skill-box">
+
+        <i class="fa-solid fa-lightbulb skill-icon"></i>
+
+        <div class="skill-description">
+          <span class="w3-large"><b>CREATIVE THINKING</b></span><br>
+          <span>
+            The IT field demands creative solutions, and through coding assignments, group projects, and brainstorming sessions, I've cultivated the ability to think innovatively, explore alternative approaches, and devise solutions meeting both technical and business requirements.
+          </span>
+        </div>
+
+      </div>
+    </li>
+
+
+
+    <li class="w3-padding-16 w3-hide-medium w3-hide-small">
+      <div class="skill-box">
+
+        <i class="fa-solid fa-list-check skill-icon"></i>
+
+        <div class="skill-description">
+          <span class="w3-large"><b>DECISION MAKING</b></span><br>
+          <span>
+            Progressing through my coursework, I've encountered diverse scenarios necessitating quick decision-making, considering factors like feasibility, scalability, security, and user experience.
+          </span>
+        </div>
+
+      </div>
+    </li>
+
+
+
+    <li class="w3-padding-16 w3-hide-medium w3-hide-small">
+      <div class="skill-box">
+
+        <i class="fa-solid fa-puzzle-piece skill-icon"></i>
+
+        <div class="skill-description">
+          <span class="w3-large"><b>PROBLEM SOLVING</b></span><br>
+          <span>
+            My BSIT coursework provided ample opportunities to develop and refine my problem-solving skills, enabling me to systematically approach and resolve IT-related challenges.
+          </span>
+        </div>
+
+      </div>
+    </li>
+
+
+  </ul>
+
+</div>
+  <hr>
+
+  
+  <div class="w3-card w3-margin">
+    <div class="w3-container w3-padding">
+  <h4>CONTACT ME</h4>
+</div>
+
+<div class="w3-container w3-white">
+
+  <div class="contact-item">
+    <i class="fa-solid fa-phone"></i>
+    <span>
+      <b>Phone Number</b><br>
+      +63 946 125 3973
+    </span>
+  </div>
+
+
+<div class="contact-item">
+
+  <i class="fa-solid fa-envelope"></i>
+
+  <span>
+    <b>Gmail</b><br>
+
+    <a 
+      href="https://mail.google.com/mail/?view=cm&fs=1&to=regin.dell.29@gmail.com"
+      target="_blank">
+
+      regin.dell.29@gmail.com
+
+    </a>
+
+  </span>
+
+</div>
+
+
+  <div class="contact-item">
+    <i class="fa-brands fa-facebook"></i>
+    <span>
+      <b>Facebook</b><br>
+      <a href="https://www.facebook.com/Deldel29/" target="_blank">
+        facebook.com/Deldel29   
+      </a>
+    </span>
+  </div>
+
+
+</div>
+  </div>
+  
+<!-- END Introduction Menu -->
+</div>
+
+<!-- END GRID -->
+</div><br>
+
+<!-- END w3-content -->
+</div>
+
+<!-- Footer -->
+<footer class="w3-container w3-dark-grey w3-padding-32 w3-margin-top w3-center">
+
+  <p>
+    © Copyright 2024 | All Rights Reserved by 
+    <a 
+      href="https://mirasolrej29.github.io/PORTFOLIO/" 
+      target="_blank"
+      class="portfolio-link">
+      
+      Regin Dell M. Mirasol
+
+    </a>
+  </p>
+
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
