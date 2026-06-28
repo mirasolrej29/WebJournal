@@ -922,3 +922,424 @@ footer {
 
 
 }
+
+/* ==========================
+   DANCING ROBOT ANIMATION
+========================== */
+
+
+.robot-container {
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+    margin:40px 0;
+
+}
+
+
+
+.robot {
+
+    position:relative;
+
+    width:220px;
+
+    height:320px;
+
+    transform:scale(1.3);
+
+    animation:
+    dance 1s infinite alternate;
+
+}
+
+
+
+/* HEAD */
+
+.robot-head {
+
+
+    width:150px;
+
+    height:120px;
+
+    background:
+
+    linear-gradient(
+        145deg,
+        #d9ffff,
+        #8bcfd8
+    );
+
+
+    border-radius:30px;
+
+
+    position:absolute;
+
+    top:20px;
+
+    left:35px;
+
+
+    border:6px solid #222;
+
+
+}
+
+
+
+/* ANTENNA */
+
+
+.antenna {
+
+    width:8px;
+
+    height:45px;
+
+    background:#00ffff;
+
+    position:absolute;
+
+    top:-20px;
+
+    left:105px;
+
+}
+
+
+.antenna::after {
+
+
+    content:"";
+
+
+    width:15px;
+
+    height:15px;
+
+
+    background:#00ffff;
+
+
+    border-radius:50%;
+
+
+    position:absolute;
+
+
+    top:-10px;
+
+    left:-5px;
+
+
+    animation:
+
+    blink 1s infinite;
+
+
+}
+
+
+
+/* EYES */
+
+
+.eye {
+
+    width:25px;
+
+    height:25px;
+
+    background:#00ffff;
+
+    border-radius:50%;
+
+    position:absolute;
+
+    top:45px;
+
+    box-shadow:
+
+    0 0 25px cyan;
+
+}
+
+
+
+.eye.left {
+
+    left:20px;
+
+}
+
+
+.eye.right {
+
+    right:20px;
+
+}
+
+
+
+/* BODY */
+
+
+.robot-body {
+
+    width:170px;
+
+    height:140px;
+
+    background:
+
+    linear-gradient(
+        145deg,
+        #eee,
+        #888
+    );
+
+    position:absolute;
+
+    top:145px;
+
+    left:25px;
+
+    border-radius:25px;
+
+    border:6px solid #222;
+
+}
+
+
+
+.screen {
+
+
+    background:#111;
+
+
+    color:#00ffff;
+
+
+    width:60px;
+
+    height:30px;
+
+
+    margin:20px auto;
+
+
+    text-align:center;
+
+
+    border-radius:5px;
+
+
+    font-size:12px;
+
+
+}
+
+
+
+/* ARMS */
+
+
+.arm {
+
+    width:25px;
+
+    height:100px;
+
+    background:#aaa;
+
+    position:absolute;
+
+    top:160px;
+
+    border-radius:20px;
+
+}
+
+
+
+.left-arm {
+
+
+    left:-5px;
+
+
+    animation:
+
+    leftDance .8s infinite alternate;
+
+
+}
+
+
+
+.right-arm {
+
+
+    right:-5px;
+
+
+    animation:
+
+    rightDance .8s infinite alternate;
+
+
+}
+
+
+
+/* LEGS */
+
+
+.leg {
+
+    width:35px;
+
+    height:80px;
+
+    background:#777;
+
+    position:absolute;
+
+    top:280px;
+
+    border-radius:20px;
+
+}
+
+
+
+.left-leg {
+
+    left:30px;
+
+}
+
+
+
+.right-leg {
+
+    right:30px;
+
+}
+
+
+
+/* ANIMATIONS */
+
+
+@keyframes dance {
+
+
+    from {
+
+        transform:
+
+        rotate(-5deg)
+        translateY(0);
+
+    }
+
+
+    to {
+
+        transform:
+
+        rotate(5deg)
+        translateY(-15px);
+
+    }
+
+}
+
+
+
+@keyframes leftDance {
+
+
+    from {
+
+        transform:rotate(20deg);
+
+    }
+
+
+    to {
+
+        transform:rotate(-40deg);
+
+    }
+
+}
+
+
+
+@keyframes rightDance {
+
+
+    from {
+
+        transform:rotate(-20deg);
+
+    }
+
+
+    to {
+
+        transform:rotate(40deg);
+
+    }
+
+}
+
+
+
+@keyframes blink {
+
+
+    50% {
+
+        opacity:.3;
+
+    }
+
+}
+
+
+
+
+.robot-message {
+
+
+    margin-top:30px;
+
+
+    font-family:"Orbitron";
+
+
+    color:#00ffff;
+
+
+    text-shadow:
+
+    0 0 10px cyan;
+
+
+    letter-spacing:2px;
+
+
+}
